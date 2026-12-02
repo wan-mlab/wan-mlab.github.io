@@ -6,6 +6,9 @@ permalink: /news/
 ---
 
 # News 
+12-01-2026
+<h>Congratulations to <b>Xinchao</b> for passing his PhD Comprehensive Exam!</h>
+<br>
 11-25-2026
 <h>A research article titled “PalmaClust: A graph-fusion framework leveraging the Palma ratio for robust ultra-rare cell type detection in scRNA-seq data” is accepted by the journal <b>Advanced Science</b> (IF 14.1). Congratulations to <b>Xingzhi</b>!</h>
 <br>
