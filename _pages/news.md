@@ -6,6 +6,12 @@ permalink: /news/
 ---
 
 # News 
+12-02-2026
+<h> <b>Ayur Anchan</b> joins our lab as a research intern. Welcome aboard!</h>
+<br>
+12-02-2026
+<h> <b>Yuxuan Lin</b> joins our lab as a research intern. Welcome aboard!</h>
+<br>
 12-01-2026
 <h>Congratulations to <b>Xinchao</b> for passing his PhD Comprehensive Exam!</h>
 <br>
