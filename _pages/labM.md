@@ -76,12 +76,12 @@ permalink: /labm/
                 <td height = "50">7003</td>
             </tr>              
             <tr>
-                <td height = "50">Mengtao Sun</td>
+                <td height = "50">Lusheng Li</td>
                 <td height = "50">12/21/2026</td>
                 <td height = "50">7003</td>
             </tr>             
             <tr>
-                <td height = "50">Lusheng Li</td>
+                <td height = "50">Mengtao Sun</td>
                 <td height = "50">12/14/2026</td>
                 <td height = "50">7003</td>
             </tr>            
