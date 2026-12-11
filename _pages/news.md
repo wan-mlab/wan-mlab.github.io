@@ -9,6 +9,9 @@ permalink: /news/
 12-09-2026
 <h> Shibiao is invited to serve as a reviewer for <b>npj Digital Medicine</b> (IF 18).</h>
 <br>
+12-08-2026
+<h> Shibiao is invited to give a seminar talk for <b>Department of Biostatistics at UNMC</b> on Jan-15-2026.</h>
+<br>
 12-06-2026
 <h>A research article titled "PalmaClust: A Graph-Fusion Framework Leveraging the Palma Ratio for Robust Ultra-Rare Cell Type Detection in scRNA-seq Data” is officially published in the journal <b>Advanced Science</b>. The link is <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79167">here</a>. Congratulations to <b>Xingzhi</b>!</h>
 <br>
