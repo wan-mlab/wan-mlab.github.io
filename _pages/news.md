@@ -6,6 +6,9 @@ permalink: /news/
 ---
 
 # News 
+12-14-2026
+<h> Shibiao is elected to serve as the <b>Member-at-Large</b> for <b>IEEE Nebraska Section</b>.</h>
+<br>
 12-09-2026
 <h> Shibiao is invited to serve as a reviewer for <b>npj Digital Medicine</b> (IF 18).</h>
 <br>
