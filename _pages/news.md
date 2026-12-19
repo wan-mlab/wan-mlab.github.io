@@ -6,6 +6,9 @@ permalink: /news/
 ---
 
 # News 
+12-19-2026
+<h>A research article titled “SAMP V2: A Novel Stacking Ensemble Learning Model for Antimicrobial Peptide Identification Based on Augmented Split Amino Acid Composition with Biochemical-Sequence-Order Information” is accepted by the journal <b>Computational Biology and Chemistry</b>. Congratulations to <b>Mengtao</b>!</h>
+<br>
 12-14-2026
 <h> Shibiao is elected to serve as the <b>Member-at-Large</b> for <b>IEEE Nebraska Section</b> starting from Jan-01-2027.</h>
 <br>
