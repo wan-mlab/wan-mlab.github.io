@@ -6,6 +6,9 @@ permalink: /news/
 ---
 
 # News 
+12-20-2026
+<h>A research article titled "Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME” is officially published in the journal <b>Advanced Science</b> (IF 14.1). The link is <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79097">here</a>. Congratulations to <b>Xinchao</b>!</h>
+<br>
 12-19-2026
 <h>A research article titled “SAMP V2: A Novel Stacking Ensemble Learning Model for Antimicrobial Peptide Identification Based on Augmented Split Amino Acid Composition with Biochemical-Sequence-Order Information” is accepted by the journal <b>Computational Biology and Chemistry</b>. Congratulations to <b>Mengtao</b>!</h>
 <br>
