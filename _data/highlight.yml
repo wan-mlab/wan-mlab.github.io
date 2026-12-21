@@ -18,9 +18,9 @@
   highlight: 1
   news2: 
 
-- title: "1. Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME"
+- title: "Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME"
   image: PRIME.jpg
-  description:
+  description: We introduce PRIME (Projection-based Robust Integration via Manifold Embedding), an ensemble framework that combines random-projection consensus anchoring, graph-Laplacian correction, and spatial-neighborhood regularization.
   authors: <b><u>X. Wu</u></b>, X. Wang, J. Wang and <b><u>S. Wan*</u></b>
   link:
     url: https://doi.org/10.1002/advs.79097
@@ -28,9 +28,9 @@
   highlight: 1
   news2:
   
-- title: "1. PalmaClust: A graph-fusion framework leveraging the Palma ratio for robust ultra-rare cell type detection in scRNA-seq data"
+- title: "PalmaClust: A graph-fusion framework leveraging the Palma ratio for robust ultra-rare cell type detection in scRNA-seq data"
   image: PalmaClust.png
-  description:
+  description: We present PalmaClust, a graph-fusion clustering framework that repurposes the Palma ratio—a tail-sensitive inequality metric in sociology—to identify marker genes driven by extreme sparsity. 
   authors: <b><u>X. Niu</u></b>, J. Wang and <b><u>S. Wan*</u></b>
   link:
     url: https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79167
