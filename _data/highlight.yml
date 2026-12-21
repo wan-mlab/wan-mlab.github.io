@@ -45,7 +45,7 @@
   link:
     url: https://febs.onlinelibrary.wiley.com/doi/10.1002/1878-0261.70211
     display: Molecular Oncology 20, 1074-1089 (2026)
-  highlight: 1
+  highlight: 0
   news2:
 
 - title: " RanBALL: An Ensemble Random Projection Model for Accurate Subtype Identification of Pediatric B-Cell Acute Lymphoblastic Leukemia"
@@ -55,7 +55,7 @@
   link:
     url: https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500965
     display: Advanced Intelligent Systems, e202500965 (2025)
-  highlight: 1
+  highlight: 0
   news2:  
   
 - title: " FUEL-mLoc: feature-unified prediction and explanation of multi-localization of cellular proteins in multiple organisms"
