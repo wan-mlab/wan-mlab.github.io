@@ -6,6 +6,9 @@ permalink: /news/
 ---
 
 # News 
+12-21-2026
+<h>Four abstracts from our lab are accepted in AACR Annual Meeting 2027. Congrats to <b>Min-jeong, Bulidierxin, Mengtao</b> and <b>Lusheng</b>!</h>
+<br>
 12-20-2026
 <h>A research article titled "Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME” is officially published in the journal <b>Advanced Science</b> (IF 14.1). The link is <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79097">here</a>. Congratulations to <b>Xinchao</b>!</h>
 <br>
