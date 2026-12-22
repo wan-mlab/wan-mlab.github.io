@@ -37,6 +37,13 @@
   number_educ: 1 
   education1: BSc in Laboratory Medicine, Peking University, China, 2025
 
+- name: Tasnimul Mohammad Fahim
+  photo: Tasnimul.jpg
+  info: Graduate Student
+  email: 
+  number_educ: 1 
+  education1: BSc in Computer Science, BRAC University, Bangladesh, 2025
+  
 - name: "This could be you !"
   photo: rock.png
   info: See <a href="https://wan-mlab.github.io/vacancies">openings</a> for more info
