@@ -6,6 +6,9 @@ permalink: /news/
 ---
 
 # News 
+12-23-2026
+<h>A research article titled “AttentionAML: An Attention-based Deep Learning Framework for Accurate Molecular Categorization of Acute Myeloid Leukemia” is accepted by the journal <b>Advanced Intelligent Systems</b>. Congratulations to <b>Lusheng</b>!</h>
+<br>
 12-21-2026
 <h>Four abstracts from our lab are accepted in AACR Annual Meeting 2027. Congrats to <b>Min-jeong, Bulidierxin, Mengtao</b> and <b>Lusheng</b>!</h>
 <br>
