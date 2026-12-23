@@ -7,7 +7,7 @@
     display: Advanced Science 13 (35), e21936 (2026)
   highlight: 1
 
-- title: " SHARP: hyperfast and accurate processing of single-cell RNA-seq data via ensemble random projection"
+- title: " SHARP: Hyperfast and Accurate Processing of Single-Cell RNA-seq Data via Ensemble Random Projection"
   image: sharp.PNG
   description: To process large-scale single-cell RNA-sequencing (scRNA-seq) data effectively without excessive distortion during dimension reduction, we present SHARP, an ensemble random projection-based algorithm that is scalable to clustering 10 million cells. Comprehensive benchmarking tests on 17 public scRNA-seq datasets demonstrate that SHARP outperforms existing methods in terms of speed and accuracy.
   authors: <b><u>S. Wan</u></b>, J. Kim and K. J. Won*.
@@ -28,7 +28,7 @@
   highlight: 1
   news2:
   
-- title: "PalmaClust: A graph-fusion framework leveraging the Palma ratio for robust ultra-rare cell type detection in scRNA-seq data"
+- title: "PalmaClust: A Graph-Fusion Framework Leveraging the Palma Ratio for Robust Ultra-Rare Cell Type Detection in scRNA-seq Data"
   image: PalmaClust.png
   description: We present PalmaClust, a graph-fusion clustering framework that repurposes the Palma ratio—a tail-sensitive inequality metric in sociology—to identify marker genes driven by extreme sparsity. 
   authors: <b><u>X. Niu</u></b>, J. Wang and <b><u>S. Wan*</u></b>
@@ -38,7 +38,7 @@
   highlight: 1
   news2:
   
-- title: " RaMBat: Accurate identification of medulloblastoma subtypes from diverse data sources with severe batch effects"
+- title: " RaMBat: Accurate Identification of Medulloblastoma Subtypes from Diverse Data Sources with Severe Batch Effects"
   image: RAMBAT.PNG
   description: We propose a novel approach called RaMBat for accurate MB subtyping from diverse data sources with severe batch effects. RaMBat could efficiently deal with the batch effects and clearly separate subtypes of MB samples from diverse data sources. 
   authors: <u>M. Sun</u>, J. Wang and <b><u>S. Wan*</u></b>
@@ -58,7 +58,7 @@
   highlight: 0
   news2:  
   
-- title: " FUEL-mLoc: feature-unified prediction and explanation of multi-localization of cellular proteins in multiple organisms"
+- title: " FUEL-mLoc: Feature-Unified Prediction and Explanation of Multi-Localization of Cellular Proteins in Multiple Organisms"
   image: go.PNG
   description: We present an interpretable and efficient web-server, namely FUEL-mLoc, using Feature-Unified prediction and Explanation of multi-Localization of cellular proteins in multiple organisms. Compared to conventional localization predictors, FUEL-mLoc has the following advantages (i) using unified features to interpret why a prediction is made (ii) being capable of predicting both single- and multi-location proteins and (iii) being able to handle proteins of multiple organisms.                          
   authors: <b><u>S. Wan*</u></b>, M.W. Mak* and S.Y. Kung
