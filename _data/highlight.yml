@@ -1,4 +1,4 @@
-- title: " Leveraging Artificial Intelligence and Large Language Models for Cancer Immunotherapy"
+- title: "Leveraging Artificial Intelligence and Large Language Models for Cancer Immunotherapy"
   image: advanced.PNG
   description: This review comprehensively examines the current landscape and future directions of AI/ML applications in cancer immunotherapy. Specifically, we discuss four key areas in AI for cancer immunotherapy (1) patient stratification, (2) biomarker discovery, (3) treatment strategy optimization, and (4) foundation models and LLMs for cancer immunotherapy.
   authors: <u>X. Wu<sup>#</sup></u>, <u>M. Sun<sup>#</sup></u>, <u>L. Li<sup>#</sup></u>, J. Wang and <b><u>S. Wan*</u></b>
@@ -7,7 +7,7 @@
     display: Advanced Science 13 (35), e21936 (2026)
   highlight: 1
 
-- title: " SHARP: Hyperfast and Accurate Processing of Single-Cell RNA-seq Data via Ensemble Random Projection"
+- title: "SHARP: Hyperfast and Accurate Processing of Single-Cell RNA-seq Data via Ensemble Random Projection"
   image: sharp.PNG
   description: To process large-scale single-cell RNA-sequencing (scRNA-seq) data effectively without excessive distortion during dimension reduction, we present SHARP, an ensemble random projection-based algorithm that is scalable to clustering 10 million cells. Comprehensive benchmarking tests on 17 public scRNA-seq datasets demonstrate that SHARP outperforms existing methods in terms of speed and accuracy.
   authors: <b><u>S. Wan</u></b>, J. Kim and K. J. Won*.
@@ -38,7 +38,7 @@
   highlight: 1
   news2:
   
-- title: " RaMBat: Accurate Identification of Medulloblastoma Subtypes from Diverse Data Sources with Severe Batch Effects"
+- title: "RaMBat: Accurate Identification of Medulloblastoma Subtypes from Diverse Data Sources with Severe Batch Effects"
   image: RAMBAT.PNG
   description: We propose a novel approach called RaMBat for accurate MB subtyping from diverse data sources with severe batch effects. RaMBat could efficiently deal with the batch effects and clearly separate subtypes of MB samples from diverse data sources. 
   authors: <u>M. Sun</u>, J. Wang and <b><u>S. Wan*</u></b>
@@ -48,7 +48,7 @@
   highlight: 0
   news2:
 
-- title: " RanBALL: An Ensemble Random Projection Model for Accurate Subtype Identification of Pediatric B-Cell Acute Lymphoblastic Leukemia"
+- title: "RanBALL: An Ensemble Random Projection Model for Accurate Subtype Identification of Pediatric B-Cell Acute Lymphoblastic Leukemia"
   image: ranball.PNG
   description: RanBALL (an ensemble random projection-based model for identifying B-ALL subtypes) is presented, an accurate and cost-effective model for B-ALL subtype identification.
   authors: <u>L. Li</u>, <u>H. Xiao</u>, <u>X. Wu</u>, Z. Tang, J. Khoury, J. Wang and <b><u>S. Wan*</u></b>
@@ -58,7 +58,7 @@
   highlight: 0
   news2:  
   
-- title: " FUEL-mLoc: Feature-Unified Prediction and Explanation of Multi-Localization of Cellular Proteins in Multiple Organisms"
+- title: "FUEL-mLoc: Feature-Unified Prediction and Explanation of Multi-Localization of Cellular Proteins in Multiple Organisms"
   image: go.PNG
   description: We present an interpretable and efficient web-server, namely FUEL-mLoc, using Feature-Unified prediction and Explanation of multi-Localization of cellular proteins in multiple organisms. Compared to conventional localization predictors, FUEL-mLoc has the following advantages (i) using unified features to interpret why a prediction is made (ii) being capable of predicting both single- and multi-location proteins and (iii) being able to handle proteins of multiple organisms.                          
   authors: <b><u>S. Wan*</u></b>, M.W. Mak* and S.Y. Kung
