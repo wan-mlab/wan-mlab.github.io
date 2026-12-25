@@ -6,6 +6,9 @@ permalink: /news/
 ---
 
 # News 
+12-24-2026
+<h>A research article titled “MetaAMI: A Novel Meta-Learning Approach for Predicting In-Hospital Mortality in Acute Myocardial Infarction” is accepted by the journal <b>Health Care Science</b>. Congratulations to <b>Bulidierxin</b>!</h>
+<br>
 12-23-2026
 <h>A research article titled “AttentionAML: An Attention-based Deep Learning Framework for Accurate Molecular Categorization of Acute Myeloid Leukemia” is accepted by the journal <b>Advanced Intelligent Systems</b>. Congratulations to <b>Lusheng</b>!</h>
 <br>
